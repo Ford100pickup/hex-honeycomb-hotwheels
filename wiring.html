@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiring diagrams · Hex Honeycomb Hot Wheels Wall</title>
+<meta name="description" content="Controller schematic, power injection, serpentine LED data path and JST pinout for the Hex Honeycomb Hot Wheels wall.">
+<meta name="author" content="Scott Mears">
+<meta name="theme-color" content="#07090d">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hex Honeycomb Hot Wheels Wall">
+<meta property="og:title" content="Wiring diagrams · Hex Honeycomb Hot Wheels Wall">
+<meta property="og:description" content="Controller schematic, power injection, serpentine LED data path and JST pinout for the Hex Honeycomb Hot Wheels wall.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lit hexagonal honeycomb wall display holding 20 die-cast cars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wiring diagrams · Hex Honeycomb Hot Wheels Wall">
+<meta name="twitter:description" content="Controller schematic, power injection, serpentine LED data path and JST pinout for the Hex Honeycomb Hot Wheels wall.">
+<meta name="twitter:image" content="assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="index.html#gallery">Gallery</a></li><li><a href="parts.html">Parts</a></li><li><a href="print.html">Print</a></li><li><a href="assembly.html">Assembly</a></li><li><a href="wiring.html" aria-current="page">Wiring</a></li><li><a href="wled.html">WLED</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="customize.html">Customize</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+<div class="page-head"><div class="wrap">
+<div class="crumbs"><a href="index.html">Home</a> / Wiring</div>
+<h1>Wiring</h1>
+<p>One 5 V supply, one fuse, one data line. The controller cell holds the ESP32 and level shifter; power is injected at the base of every column, and data snakes through all 20 cells.</p><div class="toc"><a href="#controller">Controller schematic</a><a href="#power">Power injection</a><a href="#data">Data path</a><a href="#jst">JST pinout</a><a href="#checklist">Checklist</a></div><p class="small muted" style="margin-top:14px">Click or tap any diagram to open it full size.</p>
+</div></div>
+<section id="controller" class="anchor"><div class="wrap">
+  <span class="kicker">1 · Controller</span><h2>Controller schematic</h2>
+  <div class="diagram" style="margin-bottom:22px"><a href="assets/img/diagrams/wiring-controller.svg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/diagrams/wiring-controller.svg" alt="Controller schematic: PSU through 5 A fuse to WAGO bus with 1000 µF capacitor, feeding ESP32, SN74AHCT125N and LD2410C; GPIO16 through the level shifter and 330 ohm resistor to the first cell" loading="lazy" width="1200" height="850"></a></div>
+  <div class="grid g3">
+    <div class="card"><h3>Power in</h3><p>GST60A05-P1J barrel → 18 AWG female pigtail → 5 A ATO inline fuse → WAGO 221-415 bus. The 1000 µF 10 V capacitor goes across the bus, + to 5 V.</p></div>
+    <div class="card"><h3>Data out</h3><p>ESP32 GPIO16 → SN74AHCT125N 1A (pin 2). 1Y (pin 3) → 330 Ω → DIN of cell (0,0). VCC (pin 14) to 5 V, GND (pin 7) and 1OE (pin 1) to ground.</p></div>
+    <div class="card"><h3>Sensor in</h3><p>LD2410C VCC to 5 V, GND to ground, OUT (3.3 V logic) to GPIO13. In WLED it's Button 0 with the type “PIR sensor”.</p></div>
+  </div>
+</div></section>
+
+<section id="power" class="anchor"><div class="wrap">
+  <span class="kicker">2 · Power</span><h2>Power injection across the honeycomb</h2>
+  <div class="two-col">
+    <div class="diagram"><a href="assets/img/diagrams/wiring-power.svg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/diagrams/wiring-power.svg" alt="Power injection: 18 AWG bus from the controller along the bottom row with a WAGO tap in each column's bottom cell" loading="lazy" width="1200" height="1000"></a></div>
+    <div>
+      <ul class="clean">
+        <li>An 18 AWG red/black pair runs through the bottom-row gutters: controller → (1,0) → (2,0) → (3,0) → (4,0), plus a short branch up into (0,0).</li>
+        <li>Each column's bottom car cell gets a WAGO 221-413 tap feeding its strip, so every column of 4 cells (12 LEDs, 0.72 A) is injected at its base.</li>
+        <li>The 22 AWG JST leads carry that current up the column. Serpentine hops can keep their 5 V lead, because there's one fuse and one supply.</li>
+        <li>Worst case is 12 LEDs per injection point, well under 60. Drop is &lt; 0.1 V.</li>
+        <li>Full white is ≈ 3.95 A including the ESP32 and sensor; typical display brightness is ≈ 1.5–2 A. WLED caps it at <b>4,500 mA</b>.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="data" class="anchor"><div class="wrap">
+  <span class="kicker">3 · Data</span><h2>Serpentine LED data path</h2>
+  <div class="two-col">
+    <div class="diagram"><a href="assets/img/diagrams/wiring-data.svg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/diagrams/wiring-data.svg" alt="Serpentine data path: up column 0, down column 1, up column 2, down column 3, up column 4, with LED index ranges per cell" loading="lazy" width="1200" height="1000"></a></div>
+    <div>
+      <p>The data line enters cell (0,0) and snakes: up column 0, down column 1, up column 2, down column 3, up column 4. Each hop is one JST plug through a shared face window.</p>
+      <div class="table-wrap"><table><thead><tr><th>Column</th><th>Direction</th><th class="num">LED indices</th></tr></thead><tbody>
+        <tr><td>0</td><td>up</td><td class="num">0–11</td></tr><tr><td>1</td><td>down</td><td class="num">12–23</td></tr>
+        <tr><td>2</td><td>up</td><td class="num">24–35</td></tr><tr><td>3</td><td>down</td><td class="num">36–47</td></tr>
+        <tr><td>4</td><td>up</td><td class="num">48–59</td></tr></tbody></table></div>
+      <p class="small muted mt2">The sensor's 3-wire lead (5 V, GND, OUT) runs from the sensor cell through the shared face of cell (1,0) into the controller cell.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="jst" class="anchor"><div class="wrap">
+  <span class="kicker">4 · Connectors</span><h2>JST-SM 3-pin pinout</h2>
+  <div class="diagram"><a href="assets/img/diagrams/wiring-jst.svg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/diagrams/wiring-jst.svg" alt="JST-SM 3-pin pinout: pin 1 red +5 V, pin 2 green data, pin 3 white ground; per-cell wiring from IN through three LEDs to OUT" loading="lazy" width="1200" height="640"></a></div>
+</div></section>
+
+<section id="checklist" class="anchor tight"><div class="wrap">
+  <h2>Before you power up</h2>
+  <ul class="clean">
+    <li>Fuse is at the supply output, and the capacitor's + leg is on 5 V.</li>
+    <li>The level shifter is powered from 5 V, not 3.3 V, and 1OE is grounded.</li>
+    <li>The 330 Ω resistor sits in the data line before the first pixel.</li>
+    <li>Every strip piece points the same way: DIN toward the controller along the serpentine.</li>
+    <li>The ESP32, sensor and strips share one ground.</li>
+    <li>WLED's limiter is set to 4,500 mA before you try full white.</li>
+  </ul>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:10px"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></div>
+      <p class="credit">Designed by Scott Mears (<a href="https://makerworld.com/en/@ford100pickup" rel="noopener">@ford100pickup on MakerWorld</a>)</p>
+      <p class="small mb0">Printed-part times and weights: Bambu Studio slices (Bambu A1, PETG, 6 wall loops). Prices checked 7 Dec 2026 and change often.<br>Hot Wheels is a trademark of Mattel. This is an independent fan project, not affiliated with Mattel.</p>
+      <p class="small mb0 license">Designs and docs are licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a>.</p>
+    </div>
+    <nav aria-label="Footer"><a href="index.html">Home</a> <a href="index.html#gallery">Gallery</a> <a href="parts.html">Parts</a> <a href="print.html">Print</a> <a href="assembly.html">Assembly</a> <a href="wiring.html">Wiring</a> <a href="wled.html">WLED</a> <a href="downloads.html">Downloads</a> <a href="customize.html">Customize</a></nav>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

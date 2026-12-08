@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t">
+<title id="t">Hanging order</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3ddc84"/></marker>
+  <marker id="arrw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8edf5"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a5f"/></marker>
+  <marker id="arry" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd166"/></marker>
+  <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="640"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="640" rx="18" fill="#0d1119"/>
+<g font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" fill="#e8edf5">
+<text x="30" y="44" font-size="20" text-anchor="start" fill="#e8edf5" font-weight="700"  >Hanging order</text>
+<text x="30" y="70" font-size="14" text-anchor="start" fill="#8b95a7" font-weight="400"  >Top cells first, then work down each column.</text>
+<polygon points="174.7,455.0 147.4,502.4 92.6,502.4 65.3,455.0 92.6,407.6 147.4,407.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="120.0" y="461.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >4</text>
+<polygon points="174.7,360.0 147.4,407.4 92.6,407.4 65.3,360.0 92.6,312.6 147.4,312.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="120.0" y="366.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >3</text>
+<polygon points="174.7,265.0 147.4,312.4 92.6,312.4 65.3,265.0 92.6,217.6 147.4,217.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="120.0" y="271.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >2</text>
+<polygon points="174.7,170.0 147.4,217.4 92.6,217.4 65.3,170.0 92.6,122.6 147.4,122.6" fill="#1d3346" stroke="#3a4558" stroke-width="2"/>
+<text x="120.0" y="186.0" font-size="16" text-anchor="middle" fill="#e8edf5" font-weight="700"  >1</text>
+<polygon points="257.0,502.5 229.6,549.9 174.9,549.9 147.5,502.5 174.9,455.1 229.6,455.1" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="202.27241335952166" y="508.5" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >4</text>
+<polygon points="257.0,407.5 229.6,454.9 174.9,454.9 147.5,407.5 174.9,360.1 229.6,360.1" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="202.27241335952166" y="413.5" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >3</text>
+<polygon points="257.0,312.5 229.6,359.9 174.9,359.9 147.5,312.5 174.9,265.1 229.6,265.1" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="202.27241335952166" y="318.5" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >2</text>
+<polygon points="257.0,217.5 229.6,264.9 174.9,264.9 147.5,217.5 174.9,170.1 229.6,170.1" fill="#1d3346" stroke="#3a4558" stroke-width="2"/>
+<text x="202.27241335952166" y="233.5" font-size="16" text-anchor="middle" fill="#e8edf5" font-weight="700"  >1</text>
+<polygon points="339.3,455.0 311.9,502.4 257.2,502.4 229.8,455.0 257.2,407.6 311.9,407.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="284.54482671904333" y="461.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >4</text>
+<polygon points="339.3,360.0 311.9,407.4 257.2,407.4 229.8,360.0 257.2,312.6 311.9,312.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="284.54482671904333" y="366.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >3</text>
+<polygon points="339.3,265.0 311.9,312.4 257.2,312.4 229.8,265.0 257.2,217.6 311.9,217.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="284.54482671904333" y="271.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >2</text>
+<polygon points="339.3,170.0 311.9,217.4 257.2,217.4 229.8,170.0 257.2,122.6 311.9,122.6" fill="#1d3346" stroke="#3a4558" stroke-width="2"/>
+<text x="284.54482671904333" y="186.0" font-size="16" text-anchor="middle" fill="#e8edf5" font-weight="700"  >1</text>
+<polygon points="421.6,502.5 394.2,549.9 339.5,549.9 312.1,502.5 339.5,455.1 394.2,455.1" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="366.81724007856496" y="508.5" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >4</text>
+<polygon points="421.6,407.5 394.2,454.9 339.5,454.9 312.1,407.5 339.5,360.1 394.2,360.1" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="366.81724007856496" y="413.5" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >3</text>
+<polygon points="421.6,312.5 394.2,359.9 339.5,359.9 312.1,312.5 339.5,265.1 394.2,265.1" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="366.81724007856496" y="318.5" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >2</text>
+<polygon points="421.6,217.5 394.2,264.9 339.5,264.9 312.1,217.5 339.5,170.1 394.2,170.1" fill="#1d3346" stroke="#3a4558" stroke-width="2"/>
+<text x="366.81724007856496" y="233.5" font-size="16" text-anchor="middle" fill="#e8edf5" font-weight="700"  >1</text>
+<polygon points="503.8,455.0 476.5,502.4 421.7,502.4 394.4,455.0 421.7,407.6 476.5,407.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="449.08965343808666" y="461.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >4</text>
+<polygon points="503.8,360.0 476.5,407.4 421.7,407.4 394.4,360.0 421.7,312.6 476.5,312.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="449.08965343808666" y="366.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >3</text>
+<polygon points="503.8,265.0 476.5,312.4 421.7,312.4 394.4,265.0 421.7,217.6 476.5,217.6" fill="#1b2230" stroke="#3a4558" stroke-width="2"/>
+<text x="449.08965343808666" y="271.0" font-size="16" text-anchor="middle" fill="#8b95a7" font-weight="700"  >2</text>
+<polygon points="503.8,170.0 476.5,217.4 421.7,217.4 394.4,170.0 421.7,122.6 476.5,122.6" fill="#1d3346" stroke="#3a4558" stroke-width="2"/>
+<text x="449.08965343808666" y="186.0" font-size="16" text-anchor="middle" fill="#e8edf5" font-weight="700"  >1</text>
+<polygon points="174.7,550.0 147.4,597.4 92.6,597.4 65.3,550.0 92.6,502.6 147.4,502.6" fill="#232a1b" stroke="#3a4558" stroke-width="2"/>
+<text x="120.0" y="554.0" font-size="11" text-anchor="middle" fill="#f5b041" font-weight="700"  >CTRL</text>
+<polygon points="339.3,550.0 311.9,597.4 257.2,597.4 229.8,550.0 257.2,502.6 311.9,502.6" fill="#232a1b" stroke="#3a4558" stroke-width="2"/>
+<text x="284.54482671904333" y="554.0" font-size="11" text-anchor="middle" fill="#ffd166" font-weight="700"  >SENSOR</text>
+<rect x="96.0" y="158.0" width="48" height="6" rx="2" fill="#35c2ff"/>
+<rect x="178.27241335952166" y="205.5" width="48" height="6" rx="2" fill="#35c2ff"/>
+<rect x="260.54482671904333" y="158.0" width="48" height="6" rx="2" fill="#35c2ff"/>
+<rect x="342.81724007856496" y="205.5" width="48" height="6" rx="2" fill="#35c2ff"/>
+<rect x="425.08965343808666" y="158.0" width="48" height="6" rx="2" fill="#35c2ff"/>
+<text x="560" y="150" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >1  Hook each column's top cell over</text>
+<text x="580" y="172" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >its cleat rail (blue = hanger).</text>
+<text x="560" y="210" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >2–4  Slide the next cells in from the</text>
+<text x="580" y="232" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >front: rails on top, grooves below.</text>
+<text x="560" y="270" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >5  Controller cell under column 0,</text>
+<text x="580" y="292" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >sensor cell under column 2.</text>
+<text x="560" y="330" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >6  Standoffs on the bottom cell of</text>
+<text x="580" y="352" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >every column keep it parallel.</text>
+<text x="560" y="400" font-size="14" text-anchor="start" fill="#ffd166" font-weight="400"  >To remove any cell later: pull it</text>
+<text x="560" y="422" font-size="14" text-anchor="start" fill="#ffd166" font-weight="400"  >straight out. Lift a top cell off</text>
+<text x="560" y="444" font-size="14" text-anchor="start" fill="#ffd166" font-weight="400"  >the cleat slightly first.</text>
+</g>
+</svg>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hex Honeycomb Hot Wheels Wall · 3D-printable LED display for 1:64 cars</title>
+<meta name="description" content="A 3D-printable, wall-mounted honeycomb of interlocking hex cells for 1:64 die-cast cars, with per-cell WS2812B lighting, mmWave presence sensing and WLED. Designed by Scott Mears.">
+<meta name="author" content="Scott Mears">
+<meta name="theme-color" content="#07090d">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hex Honeycomb Hot Wheels Wall">
+<meta property="og:title" content="Hex Honeycomb Hot Wheels Wall · 3D-printable LED display for 1:64 cars">
+<meta property="og:description" content="A 3D-printable, wall-mounted honeycomb of interlocking hex cells for 1:64 die-cast cars, with per-cell WS2812B lighting, mmWave presence sensing and WLED. Designed by Scott Mears.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lit hexagonal honeycomb wall display holding 20 die-cast cars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hex Honeycomb Hot Wheels Wall · 3D-printable LED display for 1:64 cars">
+<meta name="twitter:description" content="A 3D-printable, wall-mounted honeycomb of interlocking hex cells for 1:64 die-cast cars, with per-cell WS2812B lighting, mmWave presence sensing and WLED. Designed by Scott Mears.">
+<meta name="twitter:image" content="assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li><li><a href="index.html#gallery">Gallery</a></li><li><a href="parts.html">Parts</a></li><li><a href="print.html">Print</a></li><li><a href="assembly.html">Assembly</a></li><li><a href="wiring.html">Wiring</a></li><li><a href="wled.html">WLED</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="customize.html">Customize</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media"><picture><source type="image/webp" srcset="assets/img/renders/hero-800.webp 800w, assets/img/renders/hero-1400.webp 1400w" sizes="100vw"><img src="assets/img/renders/hero-1400.jpg" alt="A dimly lit wall with a hexagonal honeycomb display of 20 die-cast cars, each cell lit from above" fetchpriority="high" decoding="async" width="1400" height="735"></picture></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">3D-printable · LED-lit · Parametric</span>
+      <h1><span>Hex Honeycomb</span><br>Hot Wheels Wall</h1>
+      <p class="lead">A wall of interlocking hexagonal cells, one 1:64 car in each, lit from above and woken by a presence sensor. Every cell slides out the front, and the wall grows a column at a time.</p>
+      <div class="btns">
+        <a class="btn primary" href="downloads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg> Download the files</a>
+        <a class="btn" href="assembly.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg> Build guide</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>20 cars</b><span>5 × 4 starter wall</span></div>
+      <div class="stat"><b>90 mm</b><span>hex cells, 60 mm deep</span></div>
+      <div class="stat"><b>60 LEDs</b><span>3 per cell, WLED</span></div>
+      <div class="stat"><b>74.4 h</b><span>2.26 kg PETG on an A1</span></div>
+      <div class="stat"><b>≈ $188</b><span>electronics + hardware</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="anchor">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Gallery</span><h2>Built to be looked at</h2>
+      <p>Blender Cycles renders of the 5 × 4 starter wall, made from the same STL files you can download. Click any image for full size.</p></div>
+    <div class="gallery"><figure class="w8" data-lightbox="assets/img/renders/hero.jpg" data-caption="The 5 × 4 honeycomb in a dim room: 20 cars, every cell lit from its ceiling channel."><picture><source type="image/webp" srcset="assets/img/renders/hero-800.webp 800w, assets/img/renders/hero-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/hero-1400.jpg" alt="The 5 × 4 honeycomb in a dim room: 20 cars, every cell lit from its ceiling channel." loading="lazy" decoding="async" width="1400" height="735"></picture><figcaption>The 5 × 4 honeycomb in a dim room: 20 cars, every cell lit from its ceiling channel.</figcaption></figure><figure class="w4" data-lightbox="assets/img/renders/closeup.jpg" data-caption="One lit cell: 3 WS2812B LEDs behind a slide-in diffuser, the car on its 12° floor."><picture><source type="image/webp" srcset="assets/img/renders/closeup-800.webp 800w, assets/img/renders/closeup-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/closeup-1400.jpg" alt="One lit cell: 3 WS2812B LEDs behind a slide-in diffuser, the car on its 12° floor." loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>One lit cell: 3 WS2812B LEDs behind a slide-in diffuser, the car on its 12° floor.</figcaption></figure><figure class="w4" data-lightbox="assets/img/renders/threeq.jpg" data-caption="Three-quarter view: 70 mm off the wall, controller and sensor cells at the bottom."><picture><source type="image/webp" srcset="assets/img/renders/threeq-800.webp 800w, assets/img/renders/threeq-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/threeq-1400.jpg" alt="Three-quarter view: 70 mm off the wall, controller and sensor cells at the bottom." loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>Three-quarter view: 70 mm off the wall, controller and sensor cells at the bottom.</figcaption></figure><figure class="w8" data-lightbox="assets/img/renders/slideout.jpg" data-caption="Any cell slides straight out of the front on its six dovetails."><picture><source type="image/webp" srcset="assets/img/renders/slideout-800.webp 800w, assets/img/renders/slideout-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/slideout-1400.jpg" alt="Any cell slides straight out of the front on its six dovetails." loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>Any cell slides straight out of the front on its six dovetails.</figcaption></figure><figure class="w6" data-lightbox="assets/img/renders/dark.jpg" data-caption="Lights off: the LEDs alone light every car."><picture><source type="image/webp" srcset="assets/img/renders/dark-800.webp 800w, assets/img/renders/dark-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/dark-1400.jpg" alt="Lights off: the LEDs alone light every car." loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>Lights off: the LEDs alone light every car.</figcaption></figure><figure class="w6" data-lightbox="assets/img/renders/rainbow.jpg" data-caption="WLED effects run across all 60 pixels."><picture><source type="image/webp" srcset="assets/img/renders/rainbow-800.webp 800w, assets/img/renders/rainbow-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/rainbow-1400.jpg" alt="WLED effects run across all 60 pixels." loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>WLED effects run across all 60 pixels.</figcaption></figure><figure class="w6" data-lightbox="assets/img/renders/exploded.jpg" data-caption="Exploded cell: shell, LED strip, diffuser, cleat hanger, heat-set inserts and M3 screws."><picture><source type="image/webp" srcset="assets/img/renders/exploded-800.webp 800w, assets/img/renders/exploded-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/exploded-1400.jpg" alt="Exploded cell: shell, LED strip, diffuser, cleat hanger, heat-set inserts and M3 screws." loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>Exploded cell: shell, LED strip, diffuser, cleat hanger, heat-set inserts and M3 screws.</figcaption></figure><figure class="w6" data-lightbox="assets/img/renders/back.jpg" data-caption="From behind: two French-cleat rails, hangers on the top cells, standoffs on the bottom cells."><picture><source type="image/webp" srcset="assets/img/renders/back-800.webp 800w, assets/img/renders/back-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/back-1400.jpg" alt="From behind: two French-cleat rails, hangers on the top cells, standoffs on the bottom cells." loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>From behind: two French-cleat rails, hangers on the top cells, standoffs on the bottom cells.</figcaption></figure><figure class="w6" data-lightbox="assets/img/renders/studio_front.jpg" data-caption="Studio front view with 20 die-cast cars."><picture><source type="image/webp" srcset="assets/img/renders/studio_front-800.webp 800w, assets/img/renders/studio_front-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/studio_front-1400.jpg" alt="Studio front view with 20 die-cast cars." loading="lazy" decoding="async" width="1400" height="1050"></picture><figcaption>Studio front view with 20 die-cast cars.</figcaption></figure><figure class="w6" data-lightbox="assets/img/renders/studio_3q.jpg" data-caption="Studio three-quarter view."><picture><source type="image/webp" srcset="assets/img/renders/studio_3q-800.webp 800w, assets/img/renders/studio_3q-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 780px"><img src="assets/img/renders/studio_3q-1400.jpg" alt="Studio three-quarter view." loading="lazy" decoding="async" width="1400" height="1050"></picture><figcaption>Studio three-quarter view.</figcaption></figure></div>
+  </div>
+</section>
+
+<section id="features" class="anchor" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Features</span><h2>What makes it work</h2></div>
+    <div class="grid g4"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h10l5 9-5 9H7l-5-9z"/></svg></div><h3>Interlocking hex cells</h3><p>Flat-top hexagons, 90 mm inside, with sliding dovetails on all six faces and a printed click detent. Neighbours are pure translations, so every cell slides out the front.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h18l-1.5-4H16l-2.5-3h-5L6 11H4z"/><circle cx="7.5" cy="16" r="2"/><circle cx="16.5" cy="16" r="2"/></svg></div><h3>Cars shown side-on</h3><p>Each 1:64 car lies sideways on a 12° tilted floor, leaning toward the wall so its whole profile reads. A 2 mm front lip keeps it put; cars up to about 35 mm tall lift out.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div><h3>Lit from above</h3><p>Three WS2812B LEDs per cell sit in a ceiling channel behind a 0.8 mm slide-in diffuser. 60 pixels for the 5 × 4, all addressable in WLED.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 12l6-6"/><circle cx="12" cy="12" r="2"/><path d="M4.9 19.1A10 10 0 1 1 19.1 19.1"/><path d="M8.5 15.5a5 5 0 1 1 7 0"/></svg></div><h3>Wakes when you walk up</h3><p>An HLK-LD2410C mmWave sensor hides behind a 1.5 mm PETG lid. It sees people standing still, so the lights stay on while someone looks.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 4h18v16H3zM3 9h18M3 15h18M9 4v5M15 9v6M9 15v5"/></svg></div><h3>French-cleat wall mount</h3><p>Two printed 45° rails screw to studs or anchors. Hangers on the top cells hook over them; standoffs on the bottom cells keep the panel parallel.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6"/></svg></div><h3>Prints without supports</h3><p>Every part fits a 256 mm bed. Cells print back-plate down with the dovetails running straight up, so no supports anywhere.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10l4 8-4 8H7l-4-8z"/><path d="M12 9v6M9 12h6"/></svg></div><h3>Grows with the collection</h3><p>Add columns and rows: the 6 × 5 holds 30 cars with the same parts and wiring scheme. Swap any cell at any time.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><h3>Fully parametric</h3><p>One OpenSCAD library drives every part: cell size, floor tilt, joint clearance, detent, LED count and layout.</p></div></div>
+  </div>
+</section>
+
+<section id="specs" class="anchor">
+  <div class="wrap two-col">
+    <div>
+      <span class="kicker">Specifications</span><h2>The numbers</h2>
+      <dl class="specs" style="grid-template-columns:1fr"><div><dt>Cell</dt><dd>Flat-top hex, 90 mm inside flat-to-flat</dd></div><div><dt>Outer size</dt><dd>94.8 mm flat-to-flat, 109.5 mm point-to-point</dd></div><div><dt>Depth</dt><dd>60 mm incl. 2.4 mm back plate</dd></div><div><dt>Walls</dt><dd>2.4 mm structural</dd></div><div><dt>Floor</dt><dd>12° tilt, 6 mm rear stop, 2 mm front lip</dd></div><div><dt>Grid pitch</dt><dd>95 mm; columns 82.3 mm apart</dd></div><div><dt>Joints</dt><dd>Sliding dovetails on 6 faces, 0.20 mm clearance, 0.2 mm bump detent</dd></div><div><dt>Lighting</dt><dd>3 × WS2812B per cell, 60 LEDs for 5 × 4</dd></div><div><dt>Controller</dt><dd>ESP32 + WLED, SN74AHCT125N on GPIO16</dd></div><div><dt>Sensor</dt><dd>HLK-LD2410C on GPIO13</dd></div><div><dt>Power</dt><dd>5 V 6 A Mean Well GST60A05-P1J, 5 A fuse, 4,500 mA limit</dd></div><div><dt>Starter layout</dt><dd>5 × 4 = 20 cars, ≈ 44 × 52 cm</dd></div><div><dt>Wall stand-off</dt><dd>≈ 7 cm (10 mm cleat + 60 mm cell)</dd></div><div><dt>Print (5 × 4)</dt><dd>74.4 h · 2,255 g PETG (76.3 h · 2,317 g with coupon)</dd></div><div><dt>One car cell</dt><dd>178.7 min · 90.6 g</dd></div><div><dt>Electronics + hardware</dt><dd>≈ $188</dd></div></dl>
+    </div>
+    <div>
+      <figure class="fig" data-lightbox="assets/img/renders/exploded.jpg" data-caption="Exploded car cell"><picture><source type="image/webp" srcset="assets/img/renders/exploded-800.webp 800w, assets/img/renders/exploded-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 540px"><img src="assets/img/renders/exploded-1400.jpg" alt="Exploded view of one car cell: hex shell, LED strip, diffuser, cleat hanger, inserts and screws" loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>One car cell, exploded: shell, 3-LED strip, diffuser, cleat hanger, M3 heat-sets and screws.</figcaption></figure>
+      <figure class="fig" data-lightbox="assets/img/renders/slideout.jpg" data-caption="A cell sliding out"><picture><source type="image/webp" srcset="assets/img/renders/slideout-800.webp 800w, assets/img/renders/slideout-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 540px"><img src="assets/img/renders/slideout-1400.jpg" alt="One cell pulled forward out of the honeycomb" loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>Pull any cell straight out to swap a car or rearrange the wall.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="build" class="anchor">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Build it</span><h2>Everything you need, in order</h2>
+      <p>Start with the fit coupon, print one car cell to check your cars, then print the rest while you wire the controller.</p></div>
+    <div class="grid g3"><a class="card" href="parts.html"><h3>Bill of materials</h3><p>Printed parts with sliced times and weights, plus every electronic part with prices and links.</p><span class="more">Open →</span></a><a class="card" href="print.html"><h3>Print guide</h3><p>Bambu A1 settings, 6 wall loops, print order, filament by colour, and the fit tweaks.</p><span class="more">Open →</span></a><a class="card" href="assembly.html"><h3>Assembly guide</h3><p>Inserts, LEDs, rails and hanging order, step by step with pictures.</p><span class="more">Open →</span></a><a class="card" href="wiring.html"><h3>Wiring diagrams</h3><p>Controller schematic, power injection, serpentine data path and JST pinout.</p><span class="more">Open →</span></a><a class="card" href="wled.html"><h3>WLED setup</h3><p>LED count, GPIO16, current limiter, sensor-as-PIR button and presets.</p><span class="more">Open →</span></a><a class="card" href="customize.html"><h3>Customize</h3><p>The OpenSCAD parameters, and how to grow to a 6 × 5 wall.</p><span class="more">Open →</span></a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:10px"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></div>
+      <p class="credit">Designed by Scott Mears (<a href="https://makerworld.com/en/@ford100pickup" rel="noopener">@ford100pickup on MakerWorld</a>)</p>
+      <p class="small mb0">Printed-part times and weights: Bambu Studio slices (Bambu A1, PETG, 6 wall loops). Prices checked 7 Dec 2026 and change often.<br>Hot Wheels is a trademark of Mattel. This is an independent fan project, not affiliated with Mattel.</p>
+      <p class="small mb0 license">Designs and docs are licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a>.</p>
+    </div>
+    <nav aria-label="Footer"><a href="index.html">Home</a> <a href="index.html#gallery">Gallery</a> <a href="parts.html">Parts</a> <a href="print.html">Print</a> <a href="assembly.html">Assembly</a> <a href="wiring.html">Wiring</a> <a href="wled.html">WLED</a> <a href="downloads.html">Downloads</a> <a href="customize.html">Customize</a></nav>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

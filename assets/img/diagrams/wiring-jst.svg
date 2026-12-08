@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t">
+<title id="t">JST-SM 3-pin pinout and per-cell wiring</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3ddc84"/></marker>
+  <marker id="arrw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8edf5"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a5f"/></marker>
+  <marker id="arry" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd166"/></marker>
+  <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="640"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="640" rx="18" fill="#0d1119"/>
+<g font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" fill="#e8edf5">
+<text x="40" y="52" font-size="26" text-anchor="start" fill="#e8edf5" font-weight="700"  >JST-SM 3-pin connector pinout</text>
+<text x="40" y="80" font-size="15" text-anchor="start" fill="#8b95a7" font-weight="400"  >22 AWG, 15 cm pigtail pairs. Every cell has one lead in (DIN end) and one lead out (DOUT end).</text>
+<rect x="120" y="150" width="260" height="120" rx="10" fill="#e9e4d8" stroke="#bdb6a6" stroke-width="1.5" />
+<rect x="220" y="134" width="60" height="18" rx="3" fill="#e9e4d8" stroke="#bdb6a6"/>
+<text x="250" y="126" font-size="11" text-anchor="middle" fill="#8b95a7" font-weight="400"  >latch</text>
+<rect x="148" y="180" width="44" height="60" rx="6" fill="#2a2a2a"/>
+<circle cx="170" cy="210" r="9" fill="#c9a227"/>
+<path d="M170,270 L170,380" fill="none" stroke="#ff5a5f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="170" y="406" font-size="15" text-anchor="middle" fill="#ff5a5f" font-weight="700"  >+5 V</text>
+<text x="170" y="426" font-size="12" text-anchor="middle" fill="#8b95a7" font-weight="400"  >red wire</text>
+<text x="170" y="262" font-size="12" text-anchor="middle" fill="#555" font-weight="400"  >1</text>
+<rect x="228" y="180" width="44" height="60" rx="6" fill="#2a2a2a"/>
+<circle cx="250" cy="210" r="9" fill="#c9a227"/>
+<path d="M250,270 L250,380" fill="none" stroke="#3ddc84" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="250" y="406" font-size="15" text-anchor="middle" fill="#3ddc84" font-weight="700"  >DATA</text>
+<text x="250" y="426" font-size="12" text-anchor="middle" fill="#8b95a7" font-weight="400"  >green wire</text>
+<text x="250" y="262" font-size="12" text-anchor="middle" fill="#555" font-weight="400"  >2</text>
+<rect x="308" y="180" width="44" height="60" rx="6" fill="#2a2a2a"/>
+<circle cx="330" cy="210" r="9" fill="#c9a227"/>
+<path d="M330,270 L330,380" fill="none" stroke="#f4f4f4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="330" y="406" font-size="15" text-anchor="middle" fill="#e8edf5" font-weight="700"  >GND</text>
+<text x="330" y="426" font-size="12" text-anchor="middle" fill="#8b95a7" font-weight="400"  >white wire</text>
+<text x="330" y="262" font-size="12" text-anchor="middle" fill="#555" font-weight="400"  >3</text>
+<text x="250" y="460" font-size="12" text-anchor="middle" fill="#8b95a7" font-weight="400"  >Mating face (typical WS2812B pigtail colours)</text>
+<text x="480" y="140" font-size="18" text-anchor="start" fill="#e8edf5" font-weight="700"  >Inside one car cell</text>
+<rect x="480" y="160" width="680" height="230" rx="10" fill="#121823" stroke="#5b6577" stroke-width="1.5" />
+<rect x="670" y="250" width="300" height="44" rx="4" fill="#e9e9e4" stroke="#bbb" stroke-width="1.5" />
+<rect x="706" y="258" width="28" height="28" rx="3" fill="#fafafa" stroke="#999"/>
+<circle cx="720" cy="272" r="7" fill="#fff6d5" filter="url(#glow)"/>
+<rect x="806" y="258" width="28" height="28" rx="3" fill="#fafafa" stroke="#999"/>
+<circle cx="820" cy="272" r="7" fill="#fff6d5" filter="url(#glow)"/>
+<rect x="906" y="258" width="28" height="28" rx="3" fill="#fafafa" stroke="#999"/>
+<circle cx="920" cy="272" r="7" fill="#fff6d5" filter="url(#glow)"/>
+<text x="820" y="238" font-size="12" text-anchor="middle" fill="#8b95a7" font-weight="400"  >3 × WS2812B (50 mm piece, 60 LED/m)</text>
+<text x="674" y="314" font-size="12" text-anchor="start" fill="#3ddc84" font-weight="700"  >DIN</text>
+<text x="966" y="314" font-size="12" text-anchor="end" fill="#3ddc84" font-weight="700"  >DOUT</text>
+<path d="M590,258 L670,258" fill="none" stroke="#ff5a5f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M970,258 L1050,258" fill="none" stroke="#ff5a5f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M590,272 L670,272" fill="none" stroke="#3ddc84" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M970,272 L1050,272" fill="none" stroke="#3ddc84" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M590,286 L670,286" fill="none" stroke="#9aa4b2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M970,286 L1050,286" fill="none" stroke="#9aa4b2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="520" y="246" width="70" height="52" rx="6" fill="#e9e4d8" stroke="#bdb6a6" stroke-width="1.5" />
+<text x="555" y="277" font-size="13" text-anchor="middle" fill="#222" font-weight="700"  >IN</text>
+<rect x="1050" y="246" width="70" height="52" rx="6" fill="#e9e4d8" stroke="#bdb6a6" stroke-width="1.5" />
+<text x="1085" y="277" font-size="13" text-anchor="middle" fill="#222" font-weight="700"  >OUT</text>
+<text x="555" y="328" font-size="11" text-anchor="middle" fill="#8b95a7" font-weight="400"  >from previous cell</text>
+<text x="1085" y="328" font-size="11" text-anchor="middle" fill="#8b95a7" font-weight="400"  >to next cell</text>
+<text x="500" y="376" font-size="12" text-anchor="start" fill="#8b95a7" font-weight="400"  >Data only flows DIN → DOUT. 5 V and GND pass straight through, so column taps feed every cell above them.</text>
+<rect x="480" y="398" width="680" height="32" rx="6" fill="#1b2230"/>
+<text x="496" y="420" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="700"  >Pin</text>
+<text x="566" y="420" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="700"  >Wire</text>
+<text x="666" y="420" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="700"  >Signal</text>
+<text x="786" y="420" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="700"  >Notes</text>
+<text x="496" y="454" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >1</text>
+<text x="566" y="454" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >red</text>
+<text x="666" y="454" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >+5 V</text>
+<text x="786" y="454" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >from bus / previous cell</text>
+<text x="496" y="488" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >2</text>
+<text x="566" y="488" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >green</text>
+<text x="666" y="488" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >DATA</text>
+<text x="786" y="488" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >DIN in, DOUT out</text>
+<text x="496" y="522" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >3</text>
+<text x="566" y="522" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >white</text>
+<text x="666" y="522" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >GND</text>
+<text x="786" y="522" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >common with ESP32 GND</text>
+<text x="40" y="580" font-size="13" text-anchor="start" fill="#ffd166" font-weight="400"  >Check your strip before soldering: colours vary between sellers (some use black or blue for GND). Match the strip pads (+5V / DIN / GND).</text>
+<text x="40" y="604" font-size="13" text-anchor="start" fill="#8b95a7" font-weight="400"  >Pick one plug gender for every cell's IN side and the opposite for OUT, so any cell can swap anywhere in the chain.</text>
+</g>
+</svg>

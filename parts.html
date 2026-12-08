@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bill of materials · Hex Honeycomb Hot Wheels Wall</title>
+<meta name="description" content="Printed parts with sliced times and weights, and every electronic part with prices and links, for the Hex Honeycomb Hot Wheels wall.">
+<meta name="author" content="Scott Mears">
+<meta name="theme-color" content="#07090d">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hex Honeycomb Hot Wheels Wall">
+<meta property="og:title" content="Bill of materials · Hex Honeycomb Hot Wheels Wall">
+<meta property="og:description" content="Printed parts with sliced times and weights, and every electronic part with prices and links, for the Hex Honeycomb Hot Wheels wall.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lit hexagonal honeycomb wall display holding 20 die-cast cars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bill of materials · Hex Honeycomb Hot Wheels Wall">
+<meta name="twitter:description" content="Printed parts with sliced times and weights, and every electronic part with prices and links, for the Hex Honeycomb Hot Wheels wall.">
+<meta name="twitter:image" content="assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="index.html#gallery">Gallery</a></li><li><a href="parts.html" aria-current="page">Parts</a></li><li><a href="print.html">Print</a></li><li><a href="assembly.html">Assembly</a></li><li><a href="wiring.html">Wiring</a></li><li><a href="wled.html">WLED</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="customize.html">Customize</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+<div class="page-head"><div class="wrap">
+<div class="crumbs"><a href="index.html">Home</a> / Parts</div>
+<h1>Bill of materials</h1>
+<p>Everything for the 5 × 4 starter wall (20 car cells plus a controller cell and a sensor cell), with the 6 × 5 quantities alongside. Prices were looked up on 7 Dec 2026 and change often.</p><div class="toc"><a href="#printed">Printed parts</a><a href="#filament">Filament totals</a><a href="#electronics">Electronics &amp; hardware</a><a href="#cost">Cost summary</a><a href="#power-math">Power math</a></div>
+</div></div>
+<section id="printed" class="anchor"><div class="wrap">
+  <div class="section-head"><span class="kicker">1 · Printed parts</span><h2>Printed parts</h2>
+  <p>Times and weights come from Bambu Studio slices: Bambu A1, 0.4 mm nozzle, 0.20 mm Standard, Bambu PETG Basic, <b>6 wall loops</b>, no supports.</p></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th></th><th>Part</th><th>Material</th><th class="num">Footprint (mm)</th><th class="num">Qty 5×4</th><th class="num">Qty 6×5</th><th class="num">Time each</th><th class="num">PETG each</th></tr></thead>
+    <tbody><tr><td><img class="thumb" src="assets/img/parts/car_cell.png" alt="car_cell preview" loading="lazy" width="84" height="63"></td>
+<td><code>car_cell</code><span class="sub">Hex shell, 6 dovetails, 12° floor, LED channel, wiring windows, 2 M3 insert bosses, 2 gutter ribs</span></td><td><span class="swatch" style="background:#16255e"></span>PETG HF dark blue</td><td class="num">109.5 × 98.3 × 60</td>
+<td class="num">20</td><td class="num">30</td><td class="num">178.7 min</td><td class="num">90.55 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/controller_cell.png" alt="controller_cell preview" loading="lazy" width="84" height="63"></td>
+<td><code>controller_cell</code><span class="sub">Same shell with perfboard standoffs (66 × 46, M2) and 3 M2 lid bosses</span></td><td><span class="swatch" style="background:#5c6370"></span>PETG HF gray</td><td class="num">109.5 × 98.3 × 60</td>
+<td class="num">1</td><td class="num">1</td><td class="num">185.7 min</td><td class="num">86.96 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/controller_lid.png" alt="controller_lid preview" loading="lazy" width="84" height="63"></td>
+<td><code>controller_lid</code><span class="sub">Front cover with vents and a USB-C cutout</span></td><td><span class="swatch" style="background:#5c6370"></span>PETG HF gray</td><td class="num">109.5 × 94.8 × 1.6</td>
+<td class="num">1</td><td class="num">1</td><td class="num">24.8 min</td><td class="num">13.55 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/sensor_cell.png" alt="sensor_cell preview" loading="lazy" width="84" height="63"></td>
+<td><code>sensor_cell</code><span class="sub">Same shell with 3 M2 lid bosses</span></td><td><span class="swatch" style="background:#5c6370"></span>PETG HF gray</td><td class="num">109.5 × 98.3 × 60</td>
+<td class="num">1</td><td class="num">1</td><td class="num">183.6 min</td><td class="num">86.11 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/sensor_lid.png" alt="sensor_lid preview" loading="lazy" width="84" height="63"></td>
+<td><code>sensor_lid</code><span class="sub">1.5 mm face the radar sees through, with an LD2410C frame</span></td><td><span class="swatch" style="background:#2a2d33"></span>PETG HF black or gray</td><td class="num">109.5 × 94.8 × 4.5</td>
+<td class="num">1</td><td class="num">1</td><td class="num">24.0 min</td><td class="num">15.13 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/blank_lid.png" alt="blank_lid preview" loading="lazy" width="84" height="63"></td>
+<td><code>blank_lid</code><span class="sub">Optional cover for an empty cell</span></td><td><span class="swatch" style="background:#5c6370"></span>PETG HF gray</td><td class="num">109.5 × 94.8 × 1.6</td>
+<td class="num">0</td><td class="num">–</td><td class="num">20.9 min</td><td class="num">14.71 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/led_diffuser.png" alt="led_diffuser preview" loading="lazy" width="84" height="63"></td>
+<td><code>led_diffuser</code><span class="sub">0.8 mm slide-in strip for the LED channel</span></td><td><span class="swatch" style="background:#ecebe4"></span>White / natural PETG</td><td class="num">11.6 × 54 × 0.8</td>
+<td class="num">20</td><td class="num">30</td><td class="num">2.1 min</td><td class="num">0.68 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/cleat_hanger.png" alt="cleat_hanger preview" loading="lazy" width="84" height="63"></td>
+<td><code>cleat_hanger</code><span class="sub">45° French-cleat hook; 2 × M3 into each column's top cell</span></td><td><span class="swatch" style="background:#15171b"></span>PETG HF black</td><td class="num">64 × 22 × 10</td>
+<td class="num">5</td><td class="num">6</td><td class="num">16.6 min</td><td class="num">8.10 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/standoff.png" alt="standoff preview" loading="lazy" width="84" height="63"></td>
+<td><code>standoff</code><span class="sub">10 mm spacer for each column's bottom cell, optional #8 anti-lift hole</span></td><td><span class="swatch" style="background:#15171b"></span>PETG HF black</td><td class="num">64 × 20 × 10</td>
+<td class="num">5</td><td class="num">6</td><td class="num">18.1 min</td><td class="num">8.99 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/cleat_rail.png" alt="cleat_rail preview" loading="lazy" width="84" height="63"></td>
+<td><code>cleat_rail</code><span class="sub">45° wall cleat, 240 mm segment with splice tab and #8 countersinks every 60 mm</span></td><td><span class="swatch" style="background:#15171b"></span>PETG HF black</td><td class="num">252 × 30 × 10</td>
+<td class="num">4</td><td class="num">6</td><td class="num">64.4 min</td><td class="num">35.89 g</td></tr><tr><td><img class="thumb" src="assets/img/parts/fit_coupon.png" alt="fit_coupon preview" loading="lazy" width="84" height="63"></td>
+<td><code>fit_coupon</code><span class="sub">Two 16 mm-deep hex rings with one joint, the detent and the LED channel. Print first.</span></td><td><span class="swatch" style="background:#16255e"></span>PETG HF dark blue</td><td class="num">109.5 × 201.3 × 16</td>
+<td class="num">1</td><td class="num">–</td><td class="num">115.1 min</td><td class="num">61.51 g</td></tr></tbody>
+    <tfoot><tr><td></td><td colspan="5">5 × 4 total (without coupon)</td><td class="num">74.4 h</td><td class="num">2,255 g</td></tr>
+    <tr><td></td><td colspan="5">5 × 4 total with the fit coupon</td><td class="num">76.3 h</td><td class="num">2,317 g</td></tr></tfoot>
+  </table></div>
+  <p class="small muted mt2">The 5 × 4 totals are the sliced figures (4,465.2 min, 2,255.4 g; 4,580.3 min, 2,316.9 g with coupon). A 6 × 5 comes to about 107.3 h and 3.26 kg from the same per-part slices.</p>
+</div></section>
+
+<section id="filament" class="anchor tight"><div class="wrap">
+  <h2>Filament totals by colour (5 × 4, 6 walls)</h2>
+  <div class="grid g4">
+    <div class="card"><h3><span class="swatch" style="background:#16255e"></span>Dark blue</h3><p><b style="color:#fff;font-size:1.4rem">1,811 g</b><br>20 car cells</p></div>
+    <div class="card"><h3><span class="swatch" style="background:#5c6370"></span>Gray</h3><p><b style="color:#fff;font-size:1.4rem">202 g</b><br>controller + sensor cells and lids</p></div>
+    <div class="card"><h3><span class="swatch" style="background:#15171b"></span>Black</h3><p><b style="color:#fff;font-size:1.4rem">229 g</b><br>5 hangers, 5 standoffs, 4 rail segments</p></div>
+    <div class="card"><h3><span class="swatch" style="background:#ecebe4"></span>White / natural</h3><p><b style="color:#fff;font-size:1.4rem">14 g</b><br>20 diffusers</p></div>
+  </div>
+  <p class="small muted mt2">Plus 62 g for the fit coupon. Dark blue needs two 1 kg spools for the 20 car cells; one spool covers about 11 cells.</p>
+</div></section>
+
+<section id="electronics" class="anchor"><div class="wrap">
+  <div class="section-head"><span class="kicker">2 · Electronics &amp; hardware</span><h2>Electronics and hardware</h2>
+  <p>Many packs leave large spares. Links go to the listing that was priced; equivalent parts work.</p></div>
+  <h3 class="mt2">LEDs and light</h3><div class="table-wrap"><table><thead><tr><th>Item</th><th>Spec</th><th>Qty (5 × 4)</th><th>Price (looked up)</th><th>Source</th></tr></thead><tbody><tr><td><b>WS2812B LED strip</b></td><td>5 V, 60 LED/m, 10 mm, IP30. Needs 1.0 m, cut into 20 × 3-LED pieces.</td><td>1 reel (1 m is enough; 5 m leaves spares)</td><td><b>Not confirmed</b> for the 60/m variant. BTF-LIGHTING lists the product from $7.99 (1 m, 30/m variant). ALITOVE 16.4 ft IP67 is $23.99 (needs <code>led_sleeved=true</code>).</td><td><a href="https://www.btf-lighting.com/products/ws2812b-rgb-addressable-led-strip-dc5v" rel="noopener" target="_blank">btf-lighting.com</a> · <a href="https://www.alitove.com" rel="noopener" target="_blank">alitove.com</a></td></tr><tr><td><b>Electrolytic capacitor</b></td><td>1000 µF 10 V across 5 V/GND at the strip feed in the controller cell</td><td>1</td><td>$5.99 / 15-pack (ALLECIN)</td><td><a href="https://www.amazon.com/dp/B0CMQCC5D3" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Data resistor</b></td><td>330 Ω ¼ W, in series at the first pixel's DIN</td><td>1</td><td>$5.49 / 100 (EDGELEC)</td><td><a href="https://www.amazon.com/dp/B07HDFFN81" rel="noopener" target="_blank">Amazon</a></td></tr></tbody></table></div><h3 class="mt2">Motion sensing</h3><div class="table-wrap"><table><thead><tr><th>Item</th><th>Spec</th><th>Qty (5 × 4)</th><th>Price (looked up)</th><th>Source</th></tr></thead><tbody><tr><td><b>HLK-LD2410C</b></td><td>24 GHz mmWave presence, 5 V, OUT pin + UART</td><td>1 (3-pack gives spares)</td><td>$18.99 / 3-pack (XIITIA) · $11.99 single (EC Buying)</td><td><a href="https://www.amazon.com/dp/B0CH8CRDS6" rel="noopener" target="_blank">3-pack</a> · <a href="https://www.amazon.com/dp/B0BXDLHHH2" rel="noopener" target="_blank">single</a></td></tr></tbody></table></div><h3 class="mt2">Controller</h3><div class="table-wrap"><table><thead><tr><th>Item</th><th>Spec</th><th>Qty (5 × 4)</th><th>Price (looked up)</th><th>Source</th></tr></thead><tbody><tr><td><b>ESP32 dev board</b></td><td>ESP-WROOM-32 DevKit (30-pin), flashed with WLED</td><td>1</td><td>$9.99 (HiLetgo)</td><td><a href="https://www.amazon.com/dp/B0718T232Z" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Level shifter</b></td><td>SN74AHCT125N. 5 V supply, OE to GND; GPIO16 → 1A → 1Y → 330 Ω → DIN</td><td>1</td><td>$7.99 / 10</td><td><a href="https://www.amazon.com/dp/B08R6BCSYC" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Perfboard</b></td><td>50 × 70 mm double-sided (M2 holes at 66 × 46, matching the cell standoffs)</td><td>1</td><td>$6.99 / 10</td><td><a href="https://www.amazon.com/dp/B0DQBXGP88" rel="noopener" target="_blank">Amazon</a></td></tr></tbody></table></div><h3 class="mt2">Power</h3><div class="table-wrap"><table><thead><tr><th>Item</th><th>Spec</th><th>Qty (5 × 4)</th><th>Price (looked up)</th><th>Source</th></tr></thead><tbody><tr><td><b>PSU</b></td><td>Mean Well GST60A05-P1J, 5 V 6 A 30 W, C14 inlet, 2.1 × 5.5 mm barrel (centre +)</td><td>1</td><td><b>$19.83</b> (powersupplymall.com) · $19.40 + shipping (DigiKey / Mouser)</td><td><a href="https://www.powersupplymall.com" rel="noopener" target="_blank">powersupplymall.com</a> · <a href="https://www.digikey.com" rel="noopener" target="_blank">digikey.com</a> · <a href="https://www.mouser.com" rel="noopener" target="_blank">mouser.com</a></td></tr><tr><td><b>AC cord</b></td><td>3-prong 18 AWG IEC C13, 6 ft. Used intact in the GST60A05's C14 inlet.</td><td>1</td><td>$6.20 (Amazon Basics)</td><td><a href="https://www.amazon.com/dp/B072BYGKZZ" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Barrel pigtail</b></td><td>18 AWG, 5.5 × 2.1 mm, 5 A, 10 pairs. Use a female one at the controller cell.</td><td>1 pack</td><td>$9.29 (MILAPEAK)</td><td><a href="https://www.amazon.com/dp/B072BXB2Y8" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Inline fuse holder</b></td><td>16 AWG ATO/ATC, 4-pack with 20 fuses (3–15 A). Use one with a 5 A fuse at the PSU output.</td><td>1 pack</td><td>$7.99 (Anyongora)</td><td><a href="https://www.amazon.com/dp/B0F6NPV287" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Bus connectors</b></td><td>WAGO 221 assortment: 221-415 at the controller bus, 221-413 as column taps</td><td>1</td><td>$21.45 / 28 pc</td><td><a href="https://www.amazon.com/dp/B0CJ5QF3VX" rel="noopener" target="_blank">Amazon</a></td></tr></tbody></table></div><h3 class="mt2">Wiring and connectors</h3><div class="table-wrap"><table><thead><tr><th>Item</th><th>Spec</th><th>Qty (5 × 4)</th><th>Price (looked up)</th><th>Source</th></tr></thead><tbody><tr><td><b>JST-SM 3-pin pigtail pairs</b></td><td>22 AWG, 15 cm, M/F. One pair per car cell plus the controller lead: 21 for 5 × 4, 31 for 6 × 5.</td><td>30 pairs (20 + 10)</td><td>$9.99 / 20 pr (BTF, pennypart.com) + $8.99 / 10 pr (btf-lighting.com)</td><td><a href="https://www.pennypart.com" rel="noopener" target="_blank">pennypart.com</a> · <a href="https://www.btf-lighting.com/products/ledjst-connector" rel="noopener" target="_blank">btf-lighting.com</a></td></tr><tr><td><b>18 AWG stranded tinned copper</b></td><td>Bottom-row power bus: ≈ 0.8 m red + 0.8 m black for 5 × 4. Yellow for the sensor lead.</td><td>1 kit (6 × 13.2 ft)</td><td>$16.39 (TUOFENG)</td><td><a href="https://www.amazon.com/dp/B07G744V5Z" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Heat-shrink, solder</b></td><td>Splices at the strip pads</td><td>–</td><td>Assumed on hand</td><td>–</td></tr></tbody></table></div><h3 class="mt2">Wall mount and hardware</h3><div class="table-wrap"><table><thead><tr><th>Item</th><th>Spec</th><th>Qty (5 × 4)</th><th>Price (looked up)</th><th>Source</th></tr></thead><tbody><tr><td><b>M3 heat-set inserts</b></td><td>4.0 mm hole, 4.5 deep, in the cell back bosses: 2 per hanger + 2 per standoff</td><td>20</td><td>$8.99 / 100</td><td><a href="https://www.amazon.com/dp/B0CS6VZYL8" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>M3 screws</b></td><td>M3 × 12 button head (hanger and standoff to cell; in the kit)</td><td>20</td><td>$8.99 / 630-pc kit</td><td><a href="https://www.amazon.com/dp/B0F3CZB3RH" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>M2 self-tapping screws</b></td><td>M2 × 6 into 1.7 mm pilots: 3 per utility lid (6) + perfboard (4)</td><td>10</td><td>$4.40 / 50 (BAUM MFG)</td><td><a href="https://www.baummfg.com" rel="noopener" target="_blank">baummfg.com</a></td></tr><tr><td><b>Wall anchors + #8 screws</b></td><td>Self-drilling drywall anchors. Flat-head #8 in the rail countersinks: 4 per rail segment (16), + 5 optional anti-lift. Use studs where you can.</td><td>16–21</td><td>$9.99 / 120 pc (Vazyro #8 × 1-1/4")</td><td><a href="https://www.amazon.com/dp/B0HBQ8TK9H" rel="noopener" target="_blank">Amazon</a></td></tr><tr><td><b>Disc magnets 3 × 1 mm <span class='tag opt'>optional</span></b></td><td>Joint detent if the printed bump is too weak: <code>dt_magnets=true</code>, 1 per rail and 1 per groove</td><td>up to 132 (100 covers ~16 cells)</td><td>$13.99 (mixed kit with 100 × 3 × 1 mm)</td><td><a href="https://www.amazon.com/dp/B0CHSDVZ3L" rel="noopener" target="_blank">Amazon</a></td></tr></tbody></table></div>
+  <div class="note warn"><p><strong>Not included in the total:</strong> the WS2812B reel (price not confirmed for the 60/m variant), the optional 3 × 1 mm magnets ($13.99), white PETG, and any extra PETG spools.</p></div>
+  <p class="small muted">For walls of 30 or more cells there's an alternative supply: Mean Well LRS-75-5 (5 V 14 A, screw terminals; needs a terminal cover), $17.70 at <a href="https://www.trcelectronics.com" rel="noopener" target="_blank">TRC Electronics</a>. See <a href="customize.html#grow">growing to 6 × 5</a>.</p>
+</div></section>
+
+<section id="cost" class="anchor tight"><div class="wrap">
+  <div class="big-dl"><div><span class="kicker">Cost summary</span><h2 class="mb0">≈ $187.94 for electronics and hardware</h2>
+  <p class="muted mb0">One of each pack listed above, with the GST60A05-P1J at $19.83 and the C13 cord. The electrical parts alone (controller, sensor, power and wiring) come to about $156.</p></div>
+  <a class="btn primary" href="downloads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg> Get the files</a></div>
+</div></section>
+
+<section id="power-math" class="anchor"><div class="wrap two-col">
+  <div><span class="kicker">Power math</span><h2>Sizing the supply</h2>
+  <ul class="clean">
+    <li><b>Load:</b> 20 cells × 3 = 60 WS2812B.</li>
+    <li><b>Full white:</b> 60 × 60 mA (worst case) = 3.6 A. Add the ESP32 and LD2410C at ≈ 0.35 A for ≈ 3.95 A (≈ 20 W). With +20 % headroom that's ≈ 4.74 A.</li>
+    <li><b>Typical display</b> (warm white, ~40 %): ≈ 1.5–2 A.</li>
+    <li><b>Supply:</b> Mean Well GST60A05-P1J, 5 V 6 A desktop brick with a C14 inlet, so there's no mains wiring at all.</li>
+    <li><b>Limit:</b> set WLED's brightness limiter to <b>4,500 mA</b>. The 5.5 × 2.1 barrel is good for ≈ 5 A.</li>
+    <li><b>Injection:</b> each column of 4 cells (12 LEDs, 0.72 A) is fed at its base. Drop is &lt; 0.1 V.</li>
+  </ul></div>
+  <div class="diagram"><a href="assets/img/diagrams/wiring-power.svg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/diagrams/wiring-power.svg" alt="Power injection diagram" loading="lazy" width="1200" height="1000"></a></div>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:10px"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></div>
+      <p class="credit">Designed by Scott Mears (<a href="https://makerworld.com/en/@ford100pickup" rel="noopener">@ford100pickup on MakerWorld</a>)</p>
+      <p class="small mb0">Printed-part times and weights: Bambu Studio slices (Bambu A1, PETG, 6 wall loops). Prices checked 7 Dec 2026 and change often.<br>Hot Wheels is a trademark of Mattel. This is an independent fan project, not affiliated with Mattel.</p>
+      <p class="small mb0 license">Designs and docs are licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a>.</p>
+    </div>
+    <nav aria-label="Footer"><a href="index.html">Home</a> <a href="index.html#gallery">Gallery</a> <a href="parts.html">Parts</a> <a href="print.html">Print</a> <a href="assembly.html">Assembly</a> <a href="wiring.html">Wiring</a> <a href="wled.html">WLED</a> <a href="downloads.html">Downloads</a> <a href="customize.html">Customize</a></nav>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

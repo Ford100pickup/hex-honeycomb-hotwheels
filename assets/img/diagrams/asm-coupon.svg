@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-labelledby="t">
+<title id="t">Fit coupon test</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3ddc84"/></marker>
+  <marker id="arrw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8edf5"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a5f"/></marker>
+  <marker id="arry" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd166"/></marker>
+  <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="800" height="460"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="800" height="460" rx="18" fill="#0d1119"/>
+<g font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" fill="#e8edf5">
+<text x="30" y="44" font-size="20" text-anchor="start" fill="#e8edf5" font-weight="700"  >Fit coupon: slide the two rings together</text>
+<polygon points="332.1,355.0 291.0,426.1 209.0,426.1 167.9,355.0 209.0,283.9 291.0,283.9" fill="#1b2230" stroke="#35c2ff" stroke-width="3"/>
+<polygon points="325.1,355.0 287.5,420.0 212.5,420.0 174.9,355.0 212.5,290.0 287.5,290.0" fill="#0d1119" stroke="#3a4558" stroke-width="1.5"/>
+<text x="250" y="360" font-size="14" text-anchor="middle" fill="#8b95a7" font-weight="400"  >ring A</text>
+<polygon points="332.1,190.5 291.0,261.6 209.0,261.6 167.9,190.5 209.0,119.4 291.0,119.4" fill="#1b2230" stroke="#35c2ff" stroke-width="3"/>
+<polygon points="325.1,190.5 287.5,255.5 212.5,255.5 174.9,190.5 212.5,125.5 287.5,125.5" fill="#0d1119" stroke="#3a4558" stroke-width="1.5"/>
+<text x="250" y="195.5" font-size="14" text-anchor="middle" fill="#8b95a7" font-weight="400"  >ring B</text>
+<circle cx="250" cy="272.75" r="11" fill="#0d1119" stroke="#ffd166" stroke-width="2.5"/><circle cx="250" cy="272.75" r="3.5" fill="#ffd166"/>
+<text x="360" y="268.75" font-size="12" text-anchor="start" fill="#ffd166" font-weight="400"  >joint slides</text>
+<text x="360" y="284.75" font-size="12" text-anchor="start" fill="#ffd166" font-weight="400"  >front-to-back</text>
+<path d="M354,272.75 L268,272.75" fill="none" stroke="#ffd166" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arry)" />
+<text x="520" y="120" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >1. Print fit_coupon first (16 mm deep).</text>
+<text x="520" y="150" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >2. Line B up above A and slide it in.</text>
+<text x="520" y="180" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >3. Expect a firm push, then a click.</text>
+<text x="520" y="230" font-size="13" text-anchor="start" fill="#ffd166" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" >Too tight  → raise dt_clr</text>
+<text x="520" y="256" font-size="13" text-anchor="start" fill="#ffd166" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" >Wobbly     → dt_clr 0.15</text>
+<text x="520" y="282" font-size="13" text-anchor="start" fill="#ffd166" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" >Weak click → dt_bump 0.29</text>
+<text x="520" y="308" font-size="13" text-anchor="start" fill="#ffd166" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" >Too stiff  → dt_bump 0 (off)</text>
+<text x="520" y="340" font-size="12" text-anchor="start" fill="#8b95a7" font-weight="400" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" >Defaults: dt_clr 0.20, dt_bump 0.2</text>
+</g>
+</svg>

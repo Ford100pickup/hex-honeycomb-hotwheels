@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print guide · Hex Honeycomb Hot Wheels Wall</title>
+<meta name="description" content="Bambu A1 PETG settings, 6 wall loops, print order and fit tweaks for the Hex Honeycomb Hot Wheels wall.">
+<meta name="author" content="Scott Mears">
+<meta name="theme-color" content="#07090d">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hex Honeycomb Hot Wheels Wall">
+<meta property="og:title" content="Print guide · Hex Honeycomb Hot Wheels Wall">
+<meta property="og:description" content="Bambu A1 PETG settings, 6 wall loops, print order and fit tweaks for the Hex Honeycomb Hot Wheels wall.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lit hexagonal honeycomb wall display holding 20 die-cast cars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Print guide · Hex Honeycomb Hot Wheels Wall">
+<meta name="twitter:description" content="Bambu A1 PETG settings, 6 wall loops, print order and fit tweaks for the Hex Honeycomb Hot Wheels wall.">
+<meta name="twitter:image" content="assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="index.html#gallery">Gallery</a></li><li><a href="parts.html">Parts</a></li><li><a href="print.html" aria-current="page">Print</a></li><li><a href="assembly.html">Assembly</a></li><li><a href="wiring.html">Wiring</a></li><li><a href="wled.html">WLED</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="customize.html">Customize</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+<div class="page-head"><div class="wrap">
+<div class="crumbs"><a href="index.html">Home</a> / Print</div>
+<h1>Print guide</h1>
+<p>Settings, orientation and order for printing the honeycomb on a Bambu Lab A1 (256 mm bed). Everything prints in PETG without supports.</p><div class="toc"><a href="#settings">Settings</a><a href="#order">Print order</a><a href="#orient">Orientation &amp; times</a><a href="#tweaks">Fit tweaks</a><a href="#notes">Slicer notes</a></div>
+</div></div>
+<section id="settings" class="anchor"><div class="wrap two-col">
+  <div>
+    <span class="kicker">Settings</span><h2>Slicer settings</h2>
+    <div class="table-wrap"><table><tbody>
+      <tr><td>Printer</td><td>Bambu Lab A1, 0.4 mm nozzle, textured PEI</td></tr>
+      <tr><td>Process</td><td>0.20 mm Standard @BBL A1, <b>copy it</b> and set <b>Wall loops = 6</b> (nothing else changed)</td></tr>
+      <tr><td>Filament profile</td><td>Bambu PETG Basic @BBL A1</td></tr>
+      <tr><td>Supports</td><td>Off</td></tr>
+      <tr><td>Material</td><td>PETG (PETG HF in dark blue, gray and black; white or natural for diffusers)</td></tr>
+      <tr><td>Elephant foot</td><td>0.4 mm relief already modelled on the back edge</td></tr>
+    </tbody></table></div>
+    <div class="note hot"><p><strong>Use 6 wall loops.</strong> The stock preset prints only 2 loops, so the 2.4 mm walls come out as about 0.9 mm of solid perimeter plus infill. That's weak for a honeycomb that hangs from its top cells. With 6 loops the walls print solid.</p></div>
+  </div>
+  <figure class="fig" data-lightbox="assets/img/renders/exploded.jpg" data-caption="Exploded car cell"><picture><source type="image/webp" srcset="assets/img/renders/exploded-800.webp 800w, assets/img/renders/exploded-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 540px"><img src="assets/img/renders/exploded-1400.jpg" alt="Exploded car cell" loading="lazy" decoding="async" width="1400" height="933"></picture><figcaption>A car cell prints back-plate down: the dovetails run straight up in Z, so they need no supports.</figcaption></figure>
+</div></section>
+
+<section id="order" class="anchor"><div class="wrap">
+  <span class="kicker">Print order</span><h2>Print order</h2>
+  <div class="grid g3">
+    <div class="card"><div class="step-num"></div><h3>Fit coupon first</h3><p><code>fit_coupon</code> is two 16 mm hex rings with one full joint, the detent and the LED channel (115 min, 62 g). Slide them together. Expect a firm push and a click. Tune <code>dt_clr</code> or <code>dt_bump</code> if needed before printing cells.</p></div>
+    <div class="card"><div class="step-num"></div><h3>One car cell</h3><p>Print a single <code>car_cell</code> (about 3 h, 91 g) and check that your cars sit on the floor and lift out over the lip.</p></div>
+    <div class="card"><div class="step-num"></div><h3>Everything else</h3><p>19 more car cells, the controller and sensor cells with their lids, 20 diffusers, 5 hangers, 5 standoffs and 4 rail segments. That's about 74 h in total.</p></div>
+  </div>
+  <div class="note"><p><strong>Plate it up.</strong> One cell per plate is simplest. The diffusers, hangers and standoffs are small and batch well; the 252 mm rail segment fits the A1 bed on its own.</p></div>
+</div></section>
+
+<section id="orient" class="anchor"><div class="wrap">
+  <span class="kicker">Orientation &amp; times</span><h2>Per-part orientation, time and weight</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Part</th><th>Orientation</th><th class="num">6-wall time</th><th class="num">6-wall PETG</th><th class="num">Stock time</th><th class="num">Stock PETG</th></tr></thead>
+    <tbody><tr><td><code>car_cell</code></td><td>Back plate down</td><td class='num'>178.7 min</td><td class='num'>90.55 g</td><td class='num'>163.9 min</td><td class='num'>75.83 g</td></tr><tr><td><code>controller_cell</code></td><td>Back plate down</td><td class='num'>185.7 min</td><td class='num'>86.96 g</td><td class='num'>151.5 min</td><td class='num'>70.30 g</td></tr><tr><td><code>controller_lid</code></td><td>Face down</td><td class='num'>24.8 min</td><td class='num'>13.55 g</td><td class='num'>23.8 min</td><td class='num'>13.55 g</td></tr><tr><td><code>sensor_cell</code></td><td>Back plate down</td><td class='num'>183.6 min</td><td class='num'>86.11 g</td><td class='num'>148.2 min</td><td class='num'>69.46 g</td></tr><tr><td><code>sensor_lid</code></td><td>Face down</td><td class='num'>24.0 min</td><td class='num'>15.13 g</td><td class='num'>23.5 min</td><td class='num'>15.12 g</td></tr><tr><td><code>blank_lid</code></td><td>Face down</td><td class='num'>20.9 min</td><td class='num'>14.71 g</td><td class='num'>20.5 min</td><td class='num'>14.71 g</td></tr><tr><td><code>led_diffuser</code></td><td>Flat</td><td class='num'>2.1 min</td><td class='num'>0.68 g</td><td class='num'>2.1 min</td><td class='num'>0.68 g</td></tr><tr><td><code>cleat_hanger</code></td><td>Face down</td><td class='num'>16.6 min</td><td class='num'>8.10 g</td><td class='num'>14.5 min</td><td class='num'>5.49 g</td></tr><tr><td><code>standoff</code></td><td>Flat</td><td class='num'>18.1 min</td><td class='num'>8.99 g</td><td class='num'>15.8 min</td><td class='num'>6.01 g</td></tr><tr><td><code>cleat_rail</code></td><td>On its back (wall side down)</td><td class='num'>64.4 min</td><td class='num'>35.89 g</td><td class='num'>49.7 min</td><td class='num'>26.95 g</td></tr><tr><td><code>fit_coupon</code></td><td>Back plate down</td><td class='num'>115.1 min</td><td class='num'>61.51 g</td><td class='num'>105.6 min</td><td class='num'>55.49 g</td></tr></tbody>
+    <tfoot><tr><td colspan="2">5 × 4 (20 car cells, controller + sensor cells and lids, 20 diffusers, 5 hangers, 5 standoffs, 4 rails)</td><td class="num">74.4 h</td><td class="num">2,255 g</td><td class="num">67.0 h</td><td class="num">1,864 g</td></tr>
+    <tr><td colspan="2">… with the fit coupon</td><td class="num">76.3 h</td><td class="num">2,317 g</td><td class="num">68.7 h</td><td class="num">1,919 g</td></tr></tfoot>
+  </table></div>
+  <p class="small muted mt2">“Stock” is the unmodified 0.20 Standard preset (2 wall loops), shown only for comparison. Sliced project files for both are on the <a href="downloads.html#sliced">downloads page</a>.</p>
+</div></section>
+
+<section id="tweaks" class="anchor"><div class="wrap">
+  <span class="kicker">Fit tweaks</span><h2>Tuning the fit</h2>
+  <p class="muted">All of these are at the top of <code>scad/hex_lib.scad</code>. Change one, re-export the STL, and re-print the coupon.</p>
+  <div class="grid g2">
+    <div class="card"><h3><code>dt_bump</code> = 0.2</h3><p>Height of the printed click bump on each dovetail rail (it measures about 0.19 mm proud). The bump rubs about 54 mm of groove before it clicks, so expect a firm push. If the click feels too loose, go back to <b>0.29</b>. Set <b>0</b> to turn it off, or use <code>dt_magnets=true</code> for 3 × 1 mm magnets instead.</p></div>
+    <div class="card"><h3><code>front_lip</code> = 2</h3><p>Height of the wheel stop at the front of the floor. At 2 mm you lift a car 2.0 mm to clear it, so cars up to about 35 mm tall come out. It was 3 mm originally; raise it if you want cars held more firmly and they're all low. The inside of the lip is a ramp (about 37° as printed), so it prints without a bridge.</p></div>
+    <div class="card"><h3><code>dt_clr</code> = 0.20</h3><p>Clearance per side in the dovetails. Use <b>0.15</b> for a snug fit if the coupon wobbles; raise it if the coupon won't go together.</p></div>
+    <div class="card"><h3><code>led_sleeved</code> = false</h3><p>Set true for a silicone-sleeved (IP65/IP67) strip. The LED channel widens from 10.6 mm to 12.6 mm.</p></div>
+  </div>
+</div></section>
+
+<section id="notes" class="anchor tight"><div class="wrap">
+  <span class="kicker">Slicer notes</span><h2>Slicer checks</h2>
+  <ul class="clean">
+    <li><b>Floor underside:</b> two 1.6 mm ribs in the wire gutter split the old 70–78 mm bridge under the rear stop into 20–26 mm spans. With 6 walls the slice shows no bridge features there.</li>
+    <li><b>Front lip:</b> the old 92 mm lip bridge is gone; the ramp measures 37.4°. With 6 walls nothing is flagged.</li>
+    <li><b>Stock 2-wall only:</b> the slicer still lays 72–79 mm of internal bridge infill along the thin rear-stop band. It only matters if you print with the stock preset; with 6 walls it's clean.</li>
+    <li><b>Dovetails:</b> the flanks run straight up in Z and print clean; the bump only overhangs on its small lower cap.</li>
+    <li>All 44 sliced files pass the stock-preset check, and every part fits the A1 bed.</li>
+  </ul>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:10px"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs><polygon points="16,4 48,4 64,32 48,60 16,60 0,32" fill="#111722"/><polygon points="18,8 46,8 60,32 46,56 18,56 4,32" fill="none" stroke="url(#lg)" stroke-width="4"/><rect x="24" y="15" width="16" height="4" rx="2" fill="#fff6d5"/><path d="M15 40 h34 l-3 -7 h-6 l-4 -5 h-10 l-5 5 h-4 z" fill="url(#lg)"/></svg><span>Hex Honeycomb<small>Hot Wheels wall display</small></span></div>
+      <p class="credit">Designed by Scott Mears (<a href="https://makerworld.com/en/@ford100pickup" rel="noopener">@ford100pickup on MakerWorld</a>)</p>
+      <p class="small mb0">Printed-part times and weights: Bambu Studio slices (Bambu A1, PETG, 6 wall loops). Prices checked 7 Dec 2026 and change often.<br>Hot Wheels is a trademark of Mattel. This is an independent fan project, not affiliated with Mattel.</p>
+      <p class="small mb0 license">Designs and docs are licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a>.</p>
+    </div>
+    <nav aria-label="Footer"><a href="index.html">Home</a> <a href="index.html#gallery">Gallery</a> <a href="parts.html">Parts</a> <a href="print.html">Print</a> <a href="assembly.html">Assembly</a> <a href="wiring.html">Wiring</a> <a href="wled.html">WLED</a> <a href="downloads.html">Downloads</a> <a href="customize.html">Customize</a></nav>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

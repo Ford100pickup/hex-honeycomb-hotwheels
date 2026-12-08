@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="t">
+<title id="t">Heat-set inserts and hanger placement</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3ddc84"/></marker>
+  <marker id="arrw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e8edf5"/></marker>
+  <marker id="arrr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a5f"/></marker>
+  <marker id="arry" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd166"/></marker>
+  <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="800" height="420"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="800" height="420" rx="18" fill="#0d1119"/>
+<g font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" fill="#e8edf5">
+<text x="30" y="44" font-size="20" text-anchor="start" fill="#e8edf5" font-weight="700"  >Back of a top cell: heat-sets + cleat hanger</text>
+<polygon points="390.0,240.0 320.0,361.2 180.0,361.2 110.0,240.0 180.0,118.8 320.0,118.8" fill="#1b2230" stroke="#3a4558" stroke-width="3"/>
+<circle cx="220.4" cy="240" r="9" fill="#0d1119" stroke="#8b95a7" stroke-width="2"/>
+<circle cx="220.4" cy="240" r="5" fill="#c9a227"/>
+<circle cx="279.6" cy="240" r="9" fill="#0d1119" stroke="#8b95a7" stroke-width="2"/>
+<circle cx="279.6" cy="240" r="5" fill="#c9a227"/>
+<rect x="203" y="210" width="94" height="40" rx="4" fill="none" stroke="#35c2ff" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="250" y="200" font-size="12" text-anchor="middle" fill="#35c2ff" font-weight="400"  >cleat_hanger footprint</text>
+<text x="250" y="270" font-size="12" text-anchor="middle" fill="#8b95a7" font-weight="400"  >M3 bosses, 40 mm apart</text>
+<text x="450" y="120" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >1. Press an M3 heat-set insert into</text>
+<text x="470" y="142" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >each back boss (4.0 mm hole, 4.5 deep).</text>
+<text x="450" y="180" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >2. Top cell of each column:</text>
+<text x="470" y="202" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >cleat_hanger, 2 × M3 × 12 button head.</text>
+<text x="450" y="240" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >3. Bottom cell of each column:</text>
+<text x="470" y="262" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >standoff, 2 × M3 × 12 (+ optional #8</text>
+<text x="470" y="284" font-size="14" text-anchor="start" fill="#e8edf5" font-weight="400"  >anti-lift screw into the wall).</text>
+<text x="450" y="330" font-size="14" text-anchor="start" fill="#ffd166" font-weight="400"  >20 inserts and 20 screws for 5 × 4.</text>
+</g>
+</svg>
